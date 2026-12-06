@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Mission Digital Twin of a Low-Observable Flying-Wing UAV with Satellite Communications"
+type: software
+authors:
+  - family-names: "Sabilly"
+    given-names: "Ikhlas"
+    email: "ikhlas.sabilly@gmail.com"
+version: "1.0.0"
+date-released: "2026-12-06"
+license-url: "LICENSE"
+keywords:
+  - digital twin
+  - flying wing
+  - UAV
+  - conceptual design
+  - CFD
+  - flight dynamics
+  - satellite communications
+  - radar cross section
+  - Blender
+  - MATLAB
+abstract: >-
+  A gated, end-to-end digital twin of a jet flying-wing UAV: parametric outer mould line in Blender, Euler and RANS CFD, an aerodynamic database with trim and linear modes, beyond-line-of-sight satellite links along the mission, and a first-order signature and detection model, all driven by one parameter set and verified stage by stage.
