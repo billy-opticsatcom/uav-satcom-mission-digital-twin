@@ -12,7 +12,7 @@ A gated, end-to-end digital twin of a jet flying-wing UAV. One parameter set dri
 
 | Repository | Focus |
 |---|---|
-| [uav-cfd-euler-to-rans-laptop](https://github.com/billy-opticsatcom/uav-cfd-euler-to-rans-laptop) | Euler → RANS workflow and viscous-drag calibration |
+| [uav-cfd-euler-to-rans](https://github.com/billy-opticsatcom/uav-cfd-euler-to-rans) | Euler → RANS workflow and viscous-drag calibration |
 | [uav-satcom-multihop-adsb](https://github.com/billy-opticsatcom/uav-satcom-multihop-adsb) | GEO bent-pipe, relay-UAV and ADS-B connectivity |
 | [po-rcs-radar-detection-toolkit](https://github.com/billy-opticsatcom/po-rcs-radar-detection-toolkit) | Physical-optics RCS and detection range (canonical targets) |
 | [prism-layer-mesher](https://github.com/billy-opticsatcom/prism-layer-mesher) | Open-source prism boundary layers for SU2 (MIT) |
